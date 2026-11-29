@@ -272,3 +272,5 @@ sequenceDiagram
 
 [//]: # (GIF로 두개의 화면중 한개의 화면에서 로그인 프로젝트 생성 후 서로 웹소켓으로 통신되는 모습을 보여주면 됨)
 [//]: # (배포 후 링크까지 걸어줘야 완성임 테스트 계정도 넣어주고)
+
+[//]: # [(배포 후 링크까지 걸어줘야 완성임 테스트 계정도 넣어주고)](https://github.com/beyond-sw-camp/be17-4th-jamjaris-PhanesEditor 옛날 배포 방법)
